@@ -1,4 +1,4 @@
-# NexusC — AI YouTube Auto-Uploader
+# NexusC — Agentic AI Social Media Manager
 
 > Agentic army for social media handling, dedicated for content creators.
 
